@@ -1,0 +1,11 @@
+name = "tds-login"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Set secrets via CLI (never commit real values):
+#   wrangler secret put TELEGRAM_BOT_TOKEN
+#   wrangler secret put TELEGRAM_CHAT_ID
+
+# Secrets are set via: wrangler secret put TELEGRAM_BOT_TOKEN
+# Never put real values here — use wrangler secret put or the Cloudflare dashboard
